@@ -1,0 +1,18 @@
+numpy
+pandas
+
+#face recognition
+scikit-learn #=>SVM
+dlib-bin #=>face recognitio tools=>for face embeddings
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+#database(supa base
+supabase #database
+bcrypt #hash the imp password
+
+
+segno #URL to QR code
+pillow #image processing
+
+streamlit #web app
