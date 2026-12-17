@@ -1,18 +1,24 @@
+streamlit
+# Utilitites 
 numpy
 pandas
 
-#face recognition
-scikit-learn #=>SVM
-dlib-bin #=>face recognitio tools=>for face embeddings
+# FACE RECOGNITION
+scikit-learn
+dlib-bin
 git+https://github.com/ageitgey/face_recognition_models
 setuptools<70.0.0
 
-#database(supa base
-supabase #database
-bcrypt #hash the imp password
+
+supabase
+bcrypt
 
 
-segno #URL to QR code
-pillow #image processing
 
-streamlit #web app
+segno
+pillow
+
+
+
+librosa
+resemblyzer
